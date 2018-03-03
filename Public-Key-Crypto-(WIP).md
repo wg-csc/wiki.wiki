@@ -14,6 +14,8 @@ This is called *public key cryptography* because it has a public component, in t
 In the crypto world, the open lock would be called Bob's *public key* and his private key would be called his—ahem—*private key*.
 
 
-
 ## Implementations
 (WIP)
+
+## Recommended Readings
+https://en.wikipedia.org/wiki/Public-key_cryptography
