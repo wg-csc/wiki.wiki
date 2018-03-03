@@ -10,7 +10,7 @@ Alice uses her key to unlock the box.
 
 <sub><sup>Credit to Aaron Janse</sup></sub>
 
-This is called *public key cryptography* because it has a public component, in this case the open lock.\n
+This is called *public key cryptography* because it has a public component, in this case the open lock.
 In the crypto world, the open lock would be called Bob's *public key* and his private key would be called his—ahem—*private key*.
 
 
