@@ -7,7 +7,7 @@ In general, common sense is sufficient but it also helps to have a few guideline
 2) don't make big systematic changes without permission
 3) try to target an audience with a wide range of skill/knowledge
 
-**Contributing code**
+**Contributing code**  
 We use something called [git flow](https://github.com/nvie/gitflow). For those new to git flow, the gist of it is commit to the `develop` branch unless it's an experimental feature, in which case you should commit to a new branch named `feature/{feature-name}`.
 
 Please test code before pushing it, of course :wink:
