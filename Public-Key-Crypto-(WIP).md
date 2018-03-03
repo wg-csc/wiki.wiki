@@ -6,9 +6,14 @@ Bob sends an open lock to Alice. Bob has the key to this lock.
 Bob uses the open lock to lock a message in a box and sends the locked box to Alice.  
 Alice uses her key to unlock the box.
 
+<img src="https://raw.githubusercontent.com/wg-csc/wiki/master/asymmetric_gif/animated.gif" width="300">
+
+<sub><sup>Credit to Aaron Janse</sup></sub>
 
 This is called *public key cryptography* because it has a public component, in this case the open lock.\n
 In the crypto world, the open lock would be called Bob's *public key* and his private key would be called his—ahem—*private key*.
 
-## Implementions
+
+
+## Implementations
 (WIP)
