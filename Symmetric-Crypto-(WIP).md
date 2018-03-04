@@ -1,1 +1,1 @@
-TODO: tutorial on symmetric crypto
+Symmetric cryptography is crypto where participants already share a secret key. Some examples include a one-time pad or AES.
